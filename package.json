@@ -20,7 +20,7 @@
   },
   "license": "MIT",
   "author": "qiwei",
-  "packageManager": "pnpm@12.8.1",
+  "packageManager": "pnpm@12.26.0",
   "engines": {
     "node": ">=22.12.0"
   },

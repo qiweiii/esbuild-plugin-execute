@@ -188,7 +188,7 @@ for resolution and loading, including relative URL imports.
 
 ## Development
 
-Use Node.js 22.12.0 or newer and pnpm 12.8.1, pinned in `package.json`.
+Use Node.js 22.12.0 or newer and pnpm 12.26.0, pinned in `package.json`.
 The integration suite also requires an installed Go toolchain (Go 1.18 or newer).
 Go tests compile standard-library-only sources; no modules or toolchains are downloaded.
 For an existing checkout with a lockfile:

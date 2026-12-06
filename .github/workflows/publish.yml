@@ -76,7 +76,7 @@ jobs:
           cache: false
 
       - name: Install pinned package managers
-        run: npm install --global --ignore-scripts npm@12.2.0 pnpm@12.8.1
+        run: npm install --global --ignore-scripts npm@12.2.0 pnpm@12.26.0
 
       - name: Audit the locked dependencies
         run: pnpm audit --audit-level=high
